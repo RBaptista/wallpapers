@@ -23,7 +23,7 @@ cccccc ffffff 424153`.
 | mono | Tokyo Night, text-coloured accent | `c0caf5` | `1a1b26` | `c0caf5` | `black-cat-blue-eyes.png` | `black-hole-accretion-disk.mp4` |
 | pink | Dracula | `ff79c6` | `282a36` | `f8f8f2` | `pink-planet-crescent-moon.jpg` | `neon-pink-city-skyline.mp4` |
 | purple | Catppuccin Mocha | `cba6f7` | `1e1e2e` | `cdd6f4` | `mountain-sunset-city-lights.png` | `samurai-foggy-moonlight.mp4` |
-| red | Rosé Pine (true-red accent) | `e5484d` | `191724` | `e0def4` | `naruto-itachi-blood-moon.png` | `blood-moon-misty-peaks.mp4` |
+| red | Rosé Pine (true-red accent) | `e5484d` | `191724` | `e0def4` | `naruto-itachi-blood-moon.png` | `blood-moon-misty-peaks-soft.mp4` |
 
 ## amber (Gruvbox)
 Warm gold and orange: sunsets, deserts, golden light, fire. Gruvbox is earthy, so muted browns and
