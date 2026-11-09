@@ -15,14 +15,14 @@ cccccc ffffff 424153`.
 
 | Theme | Palette | Accent | bg | fg | Lock | Login |
 |---|---|---|---|---|---|---|
-| amber | Gruvbox dark | `fe8019` | `282828` | `ebdbb2` | `ocean-sunset-storm-clouds.jpg` | `golden-hour-island-sunset.mp4` |
-| blue | Kanagawa wave | `7e9cd8` | `1f1f28` | `dcd7ba` | `torii-starry-night.jpg` | `torii-sea-dusk.mp4` |
-| cyan | Tokyo Night (default) | `00ffff` | `1a1b26` | `c0caf5` | `neon-ring-minimal.jpg` | `cyberpunk-balcony-neon-city.mp4` |
+| amber | Gruvbox dark | `fe8019` | `282828` | `ebdbb2` | `ocean-sunset-storm-clouds.jpg` | `floating-lanterns-sunset-sea.mp4` |
+| blue | Kanagawa wave | `7e9cd8` | `1f1f28` | `dcd7ba` | `torii-starry-night.jpg` | `crescent-moon-flower-field.mp4` |
+| cyan | Tokyo Night (default) | `00ffff` | `1a1b26` | `c0caf5` | `neon-ring-minimal.jpg` | `teal-cyberpunk-city-overlook.mp4` |
 | frost | Nord | `88c0d0` | `2e3440` | `d8dee9` | `indigo-mountain-valley.jpg` | `wanderer-snowy-peaks-clouds.mp4` |
 | green | Everforest dark | `a7c080` | `2d353b` | `d3c6aa` | `green-crescent-glow.png` | `bamboo-forest-lantern-path.mp4` |
 | mono | Tokyo Night, text-coloured accent | `c0caf5` | `1a1b26` | `c0caf5` | `black-cat-blue-eyes.png` | `black-hole-accretion-disk.mp4` |
-| pink | Dracula | `ff79c6` | `282a36` | `f8f8f2` | `pink-planet-crescent-moon.jpg` | `synthwave-sunset-road.mp4` |
-| purple | Catppuccin Mocha | `cba6f7` | `1e1e2e` | `cdd6f4` | `mountain-sunset-city-lights.png` | `twilight-city-crescent-moon.mp4` |
+| pink | Dracula | `ff79c6` | `282a36` | `f8f8f2` | `pink-planet-crescent-moon.jpg` | `neon-pink-city-skyline.mp4` |
+| purple | Catppuccin Mocha | `cba6f7` | `1e1e2e` | `cdd6f4` | `mountain-sunset-city-lights.png` | `samurai-foggy-moonlight.mp4` |
 | red | Rosé Pine (true-red accent) | `e5484d` | `191724` | `e0def4` | `naruto-itachi-blood-moon.png` | `blood-moon-misty-peaks.mp4` |
 
 ## amber (Gruvbox)

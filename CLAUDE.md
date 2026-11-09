@@ -27,8 +27,9 @@ The user's flow is to drop downloaded images into a theme folder, then ask Claud
 - Files are named with descriptive kebab-case names of what the image shows (e.g. `crimson-moon-clouds.png`, `turquoise-lake-waterfall.png`), not source IDs.
 - An image belongs in the folder whose color matches its dominant palette, regardless of its name (see commit `3609060`, which moved `red-portal-machinery.png` from `cyan/` to `red/`).
 - Both `.png` and `.jpg` are in use.
-- Each folder also holds one `.mp4`: the theme's login screen video (`login=`). The wallpaper rotation and
-  picker only take image extensions, so videos never become wallpapers.
+- Each folder also holds one or more `.mp4`: the one named by `login=` is the login screen video, the rest are
+  kept alternates (never delete them; the user is still picking). The wallpaper rotation and picker only take
+  image extensions, so videos never become wallpapers.
 
 ## Login videos
 
@@ -42,6 +43,14 @@ then make it 1080p (the monitors' size) without audio, keeping it under ~16 MB:
 
 Raise `-crf` (to ~27) for very detailed clips: the bamboo forest was 58 MB at 18 and looks the same at 16 MB.
 A clip that is already 1080p just needs its audio dropped (`-map 0:v:0 -c copy -an`).
+
+What makes a login video work (green, red, mono set the bar; decided 2026-11-09): a dark scene, one glowing
+focal subject in the theme's colour, and a dark, calm bottom-right third, where the clock, date and password
+field sit. Bright clutter there (a lit car, a big blurred flower) is the usual reason a clip falls short; a
+clip with no direction can be mirrored with `hflip` to move it to the left. MoeWalls burns a faint "recorded by
+moewalls.com" into the bottom-right, so crop 5% off that corner (`crop=iw*0.95:ih*0.95:0:0`, or
+`:iw*0.05:0` after `hflip`) before scaling. Downloads: the page's `data-url` goes to
+`https://go.moewalls.com/download.php?video=<data-url>`.
 - Commit messages use conventional-commit prefixes (`feat:`, `fix:`).
 
 ## Theme moods
