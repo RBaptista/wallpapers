@@ -82,7 +82,9 @@ How the 2026-10-31 top-up was done; reuse it.
 
 When the user asks to "get new wallpapers" (or similar), do all of this without further prompting:
 
-1. Count images per folder. Top up the lower-count themes (everything under ~40); skip `cyan/`, the big default, unless asked.
+1. Count images per folder and top up the 3 themes with the fewest images. There's no target count: every run
+   grows the bottom 3, so the themes keep rising together. `cyan/` (the default) is much bigger and is only
+   included if it ever falls into the bottom 3; it isn't excluded by rule.
 2. For each theme, read its entry in `THEMES.md` (palette, accent, lock/login, Wallhaven colours and `q` words, taken from the dotfiles) and search Wallhaven as in "Adding wallpapers from Wallhaven" below. Toplist pages overlap with what's here, so go to `page=2`+ or `topRange=all` when page 1 is mostly known.
 3. Download thumbnails into the scratchpad, build contact sheets with `montage`, look at them, and pick 5–10 per theme by mood.
 4. dHash the thumbnails against the whole repo (flag ≤ 12, confirm by eye) and drop duplicates.
@@ -91,4 +93,3 @@ When the user asks to "get new wallpapers" (or similar), do all of this without 
 
 If a theme changes in the dotfiles (new accent, lock image, login video, palette), update `THEMES.md`.
 
-Aim for roughly 32–35 images per theme so "random theme at login" doesn't repeat images too soon; `cyan/` is the default and is bigger (~84).
